@@ -14,3 +14,6 @@ Build locally: `npm install`, then `npm run build`.
 - Methodist wording; Pastor Jack to approve the beliefs text.
 - Giving details and the lsumcjax.org email are current.
 - Contact forms use mailto (they open the visitor's email app). Replace with a real form service.
+
+## Publishing
+Every commit to `main`, including saves in Pages CMS, publishes to the live site through Vercel.
