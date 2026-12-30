@@ -1,0 +1,13 @@
+{
+  "email": "lsffgiving@lsumcjax.org",
+  "paypalLink": "https://www.paypal.com/us/webapps/mpp/pay-online",
+  "intro": "Your gifts support worship, ministry, and care for our neighbors. Thank you.",
+  "verse": "Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver.",
+  "verseReference": "2 Corinthians 9:7",
+  "areasText": "Whichever way you give, let us know where it should go. Tithe / Offering supports our general ministry. Faith Promise supports missions.",
+  "areas": [
+    "Tithe / Offering",
+    "Faith Promise",
+    "Other"
+  ]
+}

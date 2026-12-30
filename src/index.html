@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lake Shore Family Fellowship | Jacksonville, FL</title>
+<meta name="description" content="Lake Shore Family Fellowship: Hope, Light, Life. Join us {{church.serviceTime}}, {{church.street}}, Jacksonville, FL.">
+<meta name="theme-color" content="#101821">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="Lake Shore Family Fellowship | Jacksonville, FL">
+<meta property="og:description" content="Hope in Jesus. Light for the journey. Life that lasts. Join us {{church.serviceTime}}.">
+<script>document.documentElement.className='js'</script>
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{{{schema}}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a href="#top" class="logo" aria-label="Lake Shore Family Fellowship home">
+      <b>LAKE SHORE</b><span>FAMILY FELLOWSHIP</span>
+    </a>
+    <div class="nav__right">
+      <nav id="menu" aria-label="Primary">
+        <a href="#welcome">About</a>
+        <a href="#explore">Worship</a>
+        <a href="#team">Our Team</a>
+        <a href="#outreach">Outreach</a>
+        <a href="#beliefs">What We Believe</a>
+        <a href="/give">Give</a>
+        <a href="{{church.watchLink}}" target="_blank" rel="noopener">Watch</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<a class="pill pill--bottom" href="#contact">
+  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.800-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.500" fill="currentColor"/></svg>
+  Service Times &amp; Directions
+</a>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" style="{{heroImg}}">
+  <div class="hero__shade"></div>
+  <div class="wrap hero__in">
+    <p class="kicker reveal">Jacksonville, Florida</p>
+    <h1 class="reveal">{{home.heroTitle}}</h1>
+    <p class="hero__tag reveal">{{home.heroTagline}}</p>
+    <p class="hero__sub reveal">Join us {{church.serviceTime}} &middot; {{church.street}}</p>
+    <div class="hero__cta reveal">
+      <a class="btn btn--gold" href="#contact">Plan Your Visit</a>
+      <a class="btn btn--line" href="{{church.watchLink}}" target="_blank" rel="noopener">Watch Live</a>
+    </div>
+  </div>
+  <a class="scroll" href="#welcome" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- WELCOME -->
+<section class="band band--cream" id="welcome">
+  <div class="wrap narrow center">
+    <p class="kicker reveal">{{home.welcomeSmall}}</p>
+    <h2 class="reveal">{{home.welcomeTitle}}</h2>
+    <p class="reveal">{{home.welcomeText}}</p>
+  </div>
+</section>
+
+<!-- TILES -->
+<section class="tiles tiles--solid wrap" id="explore" aria-label="Explore">
+  <a class="tile reveal" href="#welcome"><span>Welcome</span><small>We're glad you're here</small></a>
+  <a class="tile reveal" href="#contact"><span>Worship Times</span><small>{{church.serviceTime}}</small></a>
+  <a class="tile reveal" href="{{church.watchLink}}" target="_blank" rel="noopener"><span>Watch Live</span><small>Join us online</small></a>
+  <a class="tile reveal" href="/give"><span>How to Give</span><small>Three simple ways</small></a>
+  <a class="tile reveal" href="/connectcard"><span>Prayer &amp; Connect</span><small>Share a prayer request</small></a>
+  <a class="tile reveal" href="#outreach"><span>Serve &amp; Outreach</span><small>Serving our neighbors</small></a>
+  <a class="tile reveal" href="#team"><span>Our Team</span><small>Meet our staff</small></a>
+  <a class="tile reveal" href="#contact"><span>Visit &amp; Contact</span><small>{{church.street}}</small></a>
+</section>
+
+<!-- FEATURE BANNERS -->
+<section class="wrap banners">
+  <article class="banner reveal" style="{{worshipImg}}">
+    <div class="banner__txt">
+      <h2>{{church.serviceTime}}</h2>
+      <p>{{home.worshipText}}</p>
+    </div>
+    <a class="banner__bar" href="{{church.watchLink}}" target="_blank" rel="noopener">Watch our services live</a>
+  </article>
+  <article class="banner reveal" style="{{buildingImg}}">
+    <div class="banner__txt">
+      <h2>{{home.buildingTitle}}</h2>
+      <p>{{home.buildingText}}</p>
+    </div>
+    <a class="banner__bar" href="#contact">Come visit us</a>
+  </article>
+</section>
+
+{{{gallerySection}}}
+
+<!-- OUTREACH -->
+<section class="band band--cream" id="outreach">
+  <div class="wrap">
+    <div class="center narrow">
+      <p class="kicker reveal">Outreach &amp; Care</p>
+      <h2 class="reveal">{{outreach.heading}}</h2>
+      <p class="reveal">{{outreach.intro}}</p>
+    </div>
+    <div class="outreach">
+{{{ministries}}}
+    </div>
+    <div class="legacy reveal">
+      <h3>{{outreach.closingTitle}}</h3>
+      <p>{{outreach.closingText}}</p>
+    </div>
+    <div class="center reveal outreach__cta">
+      <p>Need help? Want to serve? Tell us how we can pray for you or serve you.</p>
+      <a class="btn btn--gold" href="/connectcard">Fill Out a Connect Card</a>
+      <a class="btn btn--line" href="tel:{{phoneLink}}">Call {{church.phone}}</a>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="band" id="team">
+  <div class="wrap">
+    <div class="center narrow"><p class="kicker reveal">Our staff &middot; Our mission</p><h2 class="reveal">{{staff.heading}}</h2></div>
+    <div class="team">
+{{{people}}}
+    </div>
+  </div>
+</section>
+
+<!-- BELIEFS -->
+<section class="band band--alt" id="beliefs">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="kicker">What we believe</p>
+      <h2>{{beliefs.heading}}</h2>
+      <p class="mut">{{beliefs.intro}}</p>
+    </div>
+    <ul class="beliefs reveal">
+{{{beliefItems}}}
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="band" id="contact">
+  <div class="wrap contact">
+    <div class="reveal">
+      <p class="kicker">Plan your visit</p>
+      <h2>We'd love to meet you</h2>
+      <p class="mut" style="margin-top:0">Share a prayer request or question below. We will pray for you.</p>
+      <dl class="info">
+        <div><dt>Worship</dt><dd>{{church.serviceTime}}</dd></div>
+        <div><dt>Address</dt><dd>{{church.street}}<br>{{cityLine}}</dd></div>
+        <div><dt>Office hours</dt><dd>{{church.officeDays}}<br>{{church.officeHours}}</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:{{phoneLink}}">{{church.phone}}</a></dd></div>
+        <div class="full"><dt>Email</dt><dd><a href="mailto:{{church.email}}">{{church.email}}</a></dd></div>
+      </dl>
+      <form class="form" id="form" data-email="{{church.email}}">
+        <input name="name" placeholder="Your name" aria-label="Your name" required autocomplete="name">
+        <input name="email" type="email" placeholder="Your email" aria-label="Your email" required autocomplete="email">
+        <textarea name="msg" rows="4" placeholder="How can we pray for you, or help?" aria-label="Message" required></textarea>
+        <button class="btn btn--gold" type="submit">Send Message</button>
+        <small>Opens your email app, addressed to our office.</small>
+      </form>
+    </div>
+    <div class="map reveal">
+      <iframe title="Map to Lake Shore Family Fellowship" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{{mapLink}}"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <a href="#top" class="logo"><b>LAKE SHORE</b><span>FAMILY FELLOWSHIP</span></a>
+    <p>{{church.street}}, {{cityLine}}<br>{{church.phone}} &middot; {{church.email}}</p>
+    <div class="footer__links">
+      <a href="/give">Give</a>
+      <a href="{{church.watchLink}}" target="_blank" rel="noopener">Watch</a>
+      <a href="/connectcard">Connect Card</a>
+    </div>
+  </div>
+  <div class="wrap footer__bar">&copy; <span id="yr"></span> Lake Shore Family Fellowship. All rights reserved.</div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>

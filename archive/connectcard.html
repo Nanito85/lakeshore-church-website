@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect Card | Lake Shore Family Fellowship</title>
+<meta name="description" content="Tell us about yourself, share a prayer request, and let us know how we can connect with you.">
+<meta name="theme-color" content="#101821">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.className='js'</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav solid" id="nav">
+  <div class="wrap nav__in">
+    <a href="/" class="logo" aria-label="Lake Shore Family Fellowship home"><b>LAKE SHORE</b><span>FAMILY FELLOWSHIP</span></a>
+    <div class="nav__right">
+      <nav id="menu" aria-label="Primary">
+        <a href="/#welcome">About</a>
+        <a href="/#explore">Worship</a>
+        <a href="/#team">Our Team</a>
+        <a href="/#outreach">Outreach</a>
+        <a href="/#beliefs">What We Believe</a>
+        <a href="/give">Give</a>
+        <a href="https://www.youtube.com/channel/UC_AIqVgh2oYGUfdrr3aUv9g/live" target="_blank" rel="noopener">Watch</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="pagehero" style="--img:url(images/connect-hero.jpg)">
+    <div class="hero__shade"></div>
+    <div class="wrap pagehero__in">
+      <p class="kicker reveal">We'd love to meet you</p>
+      <h1 class="reveal">Connect Card</h1>
+      <p class="hero__sub reveal">Tell us about yourself, and let us know how we can pray for you.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap cc">
+      <aside class="cc__side reveal">
+        <h2>Glad you're here</h2>
+        <p>Whether this is your first Sunday or your fiftieth, we'd love to know you. Fill out the card and someone from our team will reach out. There's no pressure and no obligation.</p>
+        <dl class="info">
+          <div class="full"><dt>Worship</dt><dd>Sundays at 11:00 AM</dd></div>
+          <div class="full"><dt>Address</dt><dd>2246 Blanding Blvd<br>Jacksonville, Florida 32210</dd></div>
+          <div class="full"><dt>Office</dt><dd><a href="tel:+19043881780">(904) 388-1780</a><br>Monday &ndash; Thursday, 9 AM &ndash; 3 PM</dd></div>
+        </dl>
+      </aside>
+
+      <form class="ccform reveal" id="connectform">
+        <fieldset>
+          <legend>About you</legend>
+          <div class="row2">
+            <label>Full name<input name="name" required autocomplete="name"></label>
+            <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          </div>
+          <div class="row2">
+            <label><span>Phone <span class="opt">(optional)</span></span><input name="phone" type="tel" autocomplete="tel"></label>
+            <label><span>Preferred contact</span>
+              <select name="pref"><option>Email</option><option>Phone call</option><option>Text message</option></select>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>I am&hellip;</legend>
+          <div class="choices">
+            <label class="chip"><input type="radio" name="status" value="First-time guest" checked><span>A first-time guest</span></label>
+            <label class="chip"><input type="radio" name="status" value="Returning visitor"><span>Visiting again</span></label>
+            <label class="chip"><input type="radio" name="status" value="Regular attender"><span>Part of the Lake Shore family</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>I'd like to&hellip; <span class="opt">(check all that apply)</span></legend>
+          <div class="choices">
+            <label class="chip"><input type="checkbox" name="int" value="Learn more about Jesus"><span>Learn more about Jesus</span></label>
+            <label class="chip"><input type="checkbox" name="int" value="Receive prayer"><span>Receive prayer</span></label>
+            <label class="chip"><input type="checkbox" name="int" value="Serve or volunteer"><span>Serve or volunteer</span></label>
+            <label class="chip"><input type="checkbox" name="int" value="Help with community outreach"><span>Help with community outreach</span></label>
+            <label class="chip"><input type="checkbox" name="int" value="Talk with a pastor"><span>Talk with a pastor</span></label>
+            <label class="chip"><input type="checkbox" name="int" value="Need help or support"><span>Need help or support</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>How can we pray for you?</legend>
+          <label class="sr">Prayer request or message<textarea name="msg" rows="5" placeholder="Share a prayer request, a question, or anything on your heart. (Optional)"></textarea></label>
+        </fieldset>
+
+        <button class="btn btn--gold" type="submit">Send My Connect Card</button>
+        <small id="ccnote">This opens your email app with your card ready to send to our church office. Your information is only used by our church family to follow up with you.</small>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <a href="/" class="logo"><b>LAKE SHORE</b><span>FAMILY FELLOWSHIP</span></a>
+    <p>2246 Blanding Blvd, Jacksonville, FL 32210<br>(904) 388-1780 &middot; info@lakeshorefamilyfellowship.org</p>
+    <div class="footer__links">
+      <a href="/give">Give</a>
+      <a href="https://www.youtube.com/channel/UC_AIqVgh2oYGUfdrr3aUv9g/live" target="_blank" rel="noopener">Watch</a>
+      <a href="/connectcard">Connect Card</a>
+    </div>
+  </div>
+  <div class="wrap footer__bar">&copy; <span id="yr"></span> Lake Shore Family Fellowship. All rights reserved.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

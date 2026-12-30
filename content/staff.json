@@ -1,0 +1,45 @@
+{
+  "heading": "We exist for the glory of God and the good of our neighbors",
+  "people": [
+    {
+      "name": "Jack Weiand",
+      "role": "Lead Pastor",
+      "email": "Jack@LakeShoreFamilyFellowship.org",
+      "photo": "/images/jack.jpg",
+      "photoPosition": "22% 45%",
+      "bio": "Pastor Jack joined our staff in January 2026. He and his wife Hannah have served in church ministry since 2010. His teaching centers on the outrageous love of God, our grace-giving Father, and the finished work of Christ."
+    },
+    {
+      "name": "Jason McKelvey",
+      "role": "Family Pastor",
+      "email": "Jason@LakeShoreFamilyFellowship.org",
+      "photo": "/images/jason.jpg",
+      "photoPosition": "center 20%",
+      "bio": "Serving Lake Shore since 2020, Jason loves helping children and families know Jesus. (He is also a loyal Auburn fan.)"
+    },
+    {
+      "name": "Roxy Barker",
+      "role": "Office Manager",
+      "email": "Roxy@LakeShoreFamilyFellowship.org",
+      "photo": "/images/roxy.jpg",
+      "photoPosition": "center 20%",
+      "bio": "Since September 2025, Roxy has welcomed everyone who calls or visits with care and joy. She holds our church family together."
+    },
+    {
+      "name": "Monica Meuter",
+      "role": "Director of Music & Worship",
+      "email": "Monica@LakeShoreFamilyFellowship.org",
+      "photo": "/images/monica.jpg",
+      "photoPosition": "center 20%",
+      "bio": "Monica leads our choirs, handbells, and keyboard music, and loves helping the church worship with joy."
+    },
+    {
+      "name": "Matt Fisher",
+      "role": "Praise Band Director",
+      "email": "Matt@LakeShoreFamilyFellowship.org",
+      "photo": "/images/matt.jpg",
+      "photoPosition": "center 20%",
+      "bio": "Matt leads our praise band and loves worship that is joyful and Christ-centered. Hats optional."
+    }
+  ]
+}

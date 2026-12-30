@@ -1,0 +1,27 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/connect-card",
+      "destination": "/connectcard",
+      "permanent": true
+    },
+    {
+      "source": "/connect",
+      "destination": "/connectcard",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us-connect-card",
+      "destination": "/connectcard",
+      "permanent": true
+    },
+    {
+      "source": "/giving-tithing",
+      "destination": "/give",
+      "permanent": true
+    }
+  ]
+}

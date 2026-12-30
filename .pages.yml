@@ -1,0 +1,150 @@
+# Sets up the editing screens in Pages CMS (https://app.pagescms.org)
+media:
+  - name: images
+    label: Photos
+    icon: Image01
+    input: images
+    output: /images
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 15MB
+
+components:
+  email:
+    type: string
+    pattern: { regex: '^[^@\s]+@[^@\s]+\.[^@\s]+$', message: 'Enter a full email address, like name@example.com' }
+  link:
+    type: string
+    pattern: { regex: '^https://\S+$', message: 'Paste the full web address, starting with https://' }
+
+content:
+  - name: church
+    label: Contact Info & Service Times
+    type: file
+    path: content/church.json
+    operations: false
+    fields:
+      - { name: serviceTime, label: Worship time, type: string, required: true, description: 'Example: Sundays at 11 AM. Updates everywhere on the website.' }
+      - name: phone
+        label: Church phone number
+        type: string
+        required: true
+        description: 'Updates everywhere on the website.'
+        pattern: { regex: '^\D*(1\D*)?(\d\D*){10}$', message: 'Enter a 10-digit phone number, like (904) 388-1780' }
+      - { name: email, label: Church office email, component: email, required: true, description: 'Contact forms and Connect Cards are sent here.' }
+      - { name: street, label: Street address, type: string, required: true }
+      - { name: city, label: City, type: string, required: true }
+      - { name: state, label: State, type: string, required: true }
+      - { name: zip, label: ZIP code, type: string, required: true }
+      - { name: officeDays, label: Office days, type: string, required: true }
+      - { name: officeHours, label: Office hours, type: string, required: true }
+      - { name: watchLink, label: Watch Live link (YouTube), component: link, required: true }
+
+  - name: staff
+    label: Staff
+    type: file
+    path: content/staff.json
+    operations: false
+    fields:
+      - { name: heading, label: Heading above the staff, type: string, required: true }
+      - name: people
+        label: Staff members
+        type: object
+        description: 'Click a person to edit them. Use Add item for someone new, or the ⋯ menu to remove someone. Drag to change the order.'
+        list: { collapsible: { collapsed: true, summary: '{fields.name} – {fields.role}' } }
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: role, label: Job title, type: string }
+          - { name: email, label: Email, component: email }
+          - { name: photo, label: Photo, type: image }
+          - name: photoPosition
+            label: Where is the face in the photo?
+            type: select
+            default: center 20%
+            description: 'Change this only if the face looks cut off on the website.'
+            options:
+              values:
+                - { value: center 20%, label: Near the top (most photos) }
+                - { value: center 50%, label: In the middle }
+                - { value: 22% 45%, label: On the left side }
+                - { value: 78% 45%, label: On the right side }
+          - { name: bio, label: About this person, type: text }
+
+  - name: home
+    label: Home Page
+    type: file
+    path: content/home.json
+    operations: false
+    fields:
+      - { name: heroTitle, label: Big title at the top, type: string, required: true }
+      - { name: heroTagline, label: Line under the big title, type: string }
+      - { name: heroPhoto, label: Large photo at the top, type: image, description: 'Optional. A wide photo works best.' }
+      - { name: welcomeSmall, label: Welcome – small line, type: string }
+      - { name: welcomeTitle, label: Welcome – heading, type: string, required: true }
+      - { name: welcomeText, label: Welcome – message, type: text }
+      - { name: worshipText, label: Sunday worship – message, type: text }
+      - { name: worshipPhoto, label: Sunday worship – photo, type: image }
+      - { name: buildingTitle, label: Our building – heading, type: string }
+      - { name: buildingText, label: Our building – message, type: text }
+      - { name: buildingPhoto, label: Our building – photo, type: image }
+
+  - name: outreach
+    label: Outreach & Ministries
+    type: file
+    path: content/outreach.json
+    operations: false
+    fields:
+      - { name: heading, label: Heading, type: string, required: true }
+      - { name: intro, label: Introduction, type: text }
+      - name: ministries
+        label: Ministries
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{fields.title}' } }
+        fields:
+          - { name: title, label: Name, type: string, required: true }
+          - { name: text, label: Description, type: text }
+      - { name: closingTitle, label: Bottom box – heading, type: string }
+      - { name: closingText, label: Bottom box – message, type: text }
+
+  - name: beliefs
+    label: What We Believe
+    type: file
+    path: content/beliefs.json
+    operations: false
+    fields:
+      - { name: heading, label: Heading, type: string, required: true }
+      - { name: intro, label: Introduction, type: text }
+      - name: beliefs
+        label: Beliefs
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{fields.title}' } }
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: text, label: Description, type: text }
+
+  - name: gallery
+    label: Photo Gallery
+    type: file
+    path: content/gallery.json
+    operations: false
+    fields:
+      - { name: heading, label: Heading, type: string }
+      - { name: photos, label: Photos, type: image, description: 'The gallery appears on the home page once you add a photo. Six photos look best.', options: { multiple: { max: 12 } } }
+
+  - name: giving
+    label: Giving Page
+    type: file
+    path: content/giving.json
+    operations: false
+    fields:
+      - { name: email, label: Giving email (also used for PayPal), component: email, required: true, description: 'IMPORTANT: people send PayPal gifts to this address. Double-check it before saving.' }
+      - { name: paypalLink, label: PayPal button link, component: link, required: true }
+      - { name: intro, label: Line under the page title, type: text }
+      - { name: verse, label: Bible verse, type: text }
+      - { name: verseReference, label: Verse reference, type: string }
+      - { name: areasText, label: Areas of giving – message, type: text }
+      - { name: areas, label: Areas of giving, type: string, list: true }
+
+settings:
+  config: false
+  content: { merge: true }
